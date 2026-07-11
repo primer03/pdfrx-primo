@@ -91,7 +91,7 @@ PdfPageLayoutFunction pdfSpreadLayout({
       final cellWidth = maxSpreadWidth;
       final rowHeight = maxSpreadHeight;
       final top = margin;
-      double x = margin;
+      var x = margin;
       for (final g in groups) {
         _placeSpread(
           pages: pages,
@@ -113,7 +113,7 @@ PdfPageLayoutFunction pdfSpreadLayout({
     } else {
       // Vertical: stack spreads; document width is the widest spread.
       final colWidth = maxSpreadWidth;
-      double y = margin;
+      var y = margin;
       for (final g in groups) {
         final rowHeight = spreadHeight(g);
         _placeSpread(
